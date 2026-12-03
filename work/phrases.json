@@ -1,0 +1,288 @@
+[
+ {
+  "text": "Fourteen miles above a town sat a lake in the sky,",
+  "start": 0.04,
+  "end": 2.76,
+  "f0": 1,
+  "f1": 83,
+  "segments": [
+   0,
+   1
+  ]
+ },
+ {
+  "text": "twenty million tons of water behind a dam weakened by rich men.",
+  "start": 3.12,
+  "end": 6.39,
+  "f0": 94,
+  "f1": 192,
+  "segments": [
+   1,
+   2
+  ]
+ },
+ {
+  "text": "On the last day of May,",
+  "start": 6.97,
+  "end": 7.955,
+  "f0": 209,
+  "f1": 239,
+  "segments": [
+   2,
+   3
+  ]
+ },
+ {
+  "text": "1889,",
+  "start": 7.955,
+  "end": 9.433,
+  "f0": 239,
+  "f1": 283,
+  "segments": [
+   2,
+   3
+  ]
+ },
+ {
+  "text": "the dam gave up.",
+  "start": 9.433,
+  "end": 10.09,
+  "f0": 283,
+  "f1": 303,
+  "segments": [
+   2,
+   3
+  ]
+ },
+ {
+  "text": "The lake was the private playground of a millionaires' club,",
+  "start": 10.62,
+  "end": 13.33,
+  "f0": 319,
+  "f1": 400,
+  "segments": [
+   3,
+   4
+  ]
+ },
+ {
+  "text": "steel kings like Andrew Carnegie.",
+  "start": 13.57,
+  "end": 15.28,
+  "f0": 407,
+  "f1": 458,
+  "segments": [
+   4,
+   5
+  ]
+ },
+ {
+  "text": "To make it nicer,",
+  "start": 15.8,
+  "end": 16.588,
+  "f0": 474,
+  "f1": 498,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "they lowered the top of the dam.",
+  "start": 16.588,
+  "end": 17.85,
+  "f0": 498,
+  "f1": 536,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "The dam's safety pipes had already been sold for scrap.",
+  "start": 18.39,
+  "end": 20.95,
+  "f0": 552,
+  "f1": 628,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "A screen across the spillway,",
+  "start": 21.41,
+  "end": 22.921,
+  "f0": 642,
+  "f1": 688,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "to keep their fish in,",
+  "start": 22.921,
+  "end": 24.0,
+  "f0": 688,
+  "f1": 720,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "choked its only escape.",
+  "start": 24.33,
+  "end": 25.57,
+  "f0": 730,
+  "f1": 767,
+  "segments": [
+   8,
+   9
+  ]
+ },
+ {
+  "text": "Daniel Morrell,",
+  "start": 26.14,
+  "end": 26.883,
+  "f0": 784,
+  "f1": 806,
+  "segments": [
+   9,
+   10
+  ]
+ },
+ {
+  "text": "who ran the iron works below,",
+  "start": 26.883,
+  "end": 28.37,
+  "f0": 806,
+  "f1": 851,
+  "segments": [
+   9,
+   10
+  ]
+ },
+ {
+  "text": "warned the club for years.",
+  "start": 28.62,
+  "end": 30.0,
+  "f0": 859,
+  "f1": 900,
+  "segments": [
+   10,
+   11
+  ]
+ },
+ {
+  "text": "They promised repairs,",
+  "start": 30.38,
+  "end": 31.43,
+  "f0": 911,
+  "f1": 943,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "and did almost nothing.",
+  "start": 31.43,
+  "end": 32.69,
+  "f0": 943,
+  "f1": 981,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "Then the rains came,",
+  "start": 33.24,
+  "end": 34.01,
+  "f0": 997,
+  "f1": 1020,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "ten inches in a single day.",
+  "start": 34.23,
+  "end": 36.04,
+  "f0": 1027,
+  "f1": 1081,
+  "segments": [
+   13,
+   14
+  ]
+ },
+ {
+  "text": "At ten minutes past three,",
+  "start": 36.54,
+  "end": 38.85,
+  "f0": 1096,
+  "f1": 1166,
+  "segments": [
+   14,
+   15
+  ]
+ },
+ {
+  "text": "the dam collapsed.",
+  "start": 39.27,
+  "end": 40.26,
+  "f0": 1178,
+  "f1": 1208,
+  "segments": [
+   15,
+   16
+  ]
+ },
+ {
+  "text": "The wall of water covered fourteen miles in under an hour and smashed into Johnstown.",
+  "start": 40.46,
+  "end": 44.18,
+  "f0": 1214,
+  "f1": 1325,
+  "segments": [
+   16,
+   18
+  ]
+ },
+ {
+  "text": "When it fell back,",
+  "start": 44.73,
+  "end": 45.49,
+  "f0": 1342,
+  "f1": 1365,
+  "segments": [
+   18,
+   19
+  ]
+ },
+ {
+  "text": "two thousand two hundred and nine people were dead,",
+  "start": 45.89,
+  "end": 48.37,
+  "f0": 1377,
+  "f1": 1451,
+  "segments": [
+   19,
+   20
+  ]
+ },
+ {
+  "text": "ninety-nine whole families gone.",
+  "start": 48.68,
+  "end": 50.87,
+  "f0": 1460,
+  "f1": 1526,
+  "segments": [
+   20,
+   21
+  ]
+ }
+]
